@@ -1,4 +1,5 @@
 # unsad
+<<<<<<< HEAD
 
 It is a meme app that makes you unsad.
 
@@ -14,3 +15,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+it is meem app that make you unsad 
+>>>>>>> 1a4d9d81a4fff0dcb2f206b080f15fd055b64736
